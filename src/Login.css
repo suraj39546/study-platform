@@ -1,0 +1,140 @@
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;
+  background:
+    radial-gradient(circle at top left, #1c3560 0%, transparent 40%),
+    #080d1b;
+  color: white;
+}
+
+.login-box {
+  width: 100%;
+  max-width: 450px;
+  padding: 35px;
+  background: #111b30;
+  border: 1px solid #293c60;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.login-box h1 {
+  text-align: center;
+  font-size: 36px;
+  color: #69a0ff;
+  letter-spacing: 2px;
+}
+
+.login-subtitle {
+  text-align: center;
+  color: #aab4cc;
+  margin: 10px 0 25px;
+}
+
+.login-back {
+  background: transparent;
+  color: #b8c7e5;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.login-tabs {
+  display: flex;
+  background: #0a1222;
+  padding: 5px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.login-tabs button {
+  flex: 1;
+  padding: 12px;
+  background: transparent;
+  border: none;
+  color: #aab4cc;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.login-tabs button.active {
+  background: #3478ed;
+  color: white;
+}
+
+.login-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.login-box label {
+  color: #d6e0f5;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.login-box input,
+.login-box select {
+  width: 100%;
+  padding: 13px;
+  background: #0a1222;
+  border: 1px solid #344766;
+  border-radius: 9px;
+  color: white;
+  outline: none;
+  font-size: 14px;
+}
+
+.login-box input:focus,
+.login-box select:focus {
+  border-color: #4d91ff;
+}
+
+.login-box select option {
+  background: #111b30;
+  color: white;
+}
+
+.login-submit {
+  margin-top: 18px;
+  padding: 14px;
+  background: linear-gradient(90deg, #3478ed, #5b9bff);
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-submit:hover {
+  opacity: 0.9;
+}
+
+.login-switch {
+  text-align: center;
+  color: #aab4cc;
+  margin-top: 22px;
+  font-size: 14px;
+}
+
+.login-switch button {
+  background: transparent;
+  border: none;
+  color: #69a0ff;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+@media (max-width: 500px) {
+  .login-box {
+    padding: 24px;
+  }
+}

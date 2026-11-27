@@ -1,0 +1,291 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #080d1b;
+  color: white;
+}
+
+.study-app {
+  min-height: 100vh;
+}
+
+.navbar {
+  height: 80px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #0d1428;
+  border-bottom: 1px solid #202a43;
+}
+
+.brand {
+  font-size: 28px;
+  font-weight: 800;
+  color: white;
+}
+
+.brand span {
+  color: #6c8cff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  color: #c4cbe0;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.nav-links a:hover {
+  color: #829cff;
+}
+
+button, .start-btn {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background: #5578ff;
+  color: white;
+  padding: 13px 22px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-btn:hover, .start-btn:hover {
+  background: #3458e8;
+}
+
+.hero-section {
+  min-height: 530px;
+  padding: 90px 10%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  background: radial-gradient(circle at 80% 40%, #202f66, #080d1b 60%);
+}
+
+.hero-content {
+  max-width: 570px;
+}
+
+.tagline {
+  color: #809aff;
+  letter-spacing: 3px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  font-size: clamp(42px, 6vw, 66px);
+  line-height: 1.12;
+  margin-bottom: 22px;
+}
+
+.hero-content h1 span {
+  color: #7794ff;
+}
+
+.hero-text {
+  color: #aab4ce;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  max-width: 500px;
+}
+
+.hero-card {
+  width: 340px;
+  padding: 38px 28px;
+  text-align: center;
+  background: #141e38;
+  border: 1px solid #344574;
+  border-radius: 22px;
+  box-shadow: 0 20px 60px #0005;
+}
+
+.book-icon {
+  font-size: 65px;
+  margin-bottom: 20px;
+}
+
+.hero-card h2 {
+  margin-bottom: 10px;
+}
+
+.hero-card p {
+  color: #aab4ce;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #34405c;
+}
+
+.stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.stats strong {
+  color: #8ba2ff;
+  font-size: 20px;
+}
+
+.stats small {
+  color: #aab4ce;
+}
+
+.classes-section, .features-section {
+  padding: 85px 10%;
+  text-align: center;
+}
+
+.classes-section h2, .features-section h2 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.classes-section > p:not(.tagline) {
+  color: #aab4ce;
+}
+
+.class-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 45px;
+}
+
+.class-card, .feature-card {
+  background: #141e38;
+  border: 1px solid #293958;
+  padding: 28px 20px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.class-card:hover, .feature-card:hover {
+  transform: translateY(-7px);
+  border-color: #718cff;
+}
+
+.class-number {
+  font-size: 42px;
+  font-weight: 800;
+  color: #819aff;
+}
+
+.class-card h3 {
+  margin: 12px 0;
+  font-size: 21px;
+}
+
+.class-card p, .feature-card p {
+  color: #aab4ce;
+  font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.class-card button {
+  padding: 10px 17px;
+}
+
+.features-section {
+  background: #0d1428;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.feature-card {
+  text-align: left;
+  min-height: 150px;
+}
+
+.feature-card h3 {
+  color: #91a8ff;
+  margin-bottom: 15px;
+}
+
+footer {
+  padding: 50px 20px;
+  text-align: center;
+  background: #080d1b;
+  border-top: 1px solid #293958;
+}
+
+footer h2 {
+  margin-bottom: 12px;
+  color: #829aff;
+}
+
+footer p {
+  color: #aab4ce;
+  margin-bottom: 20px;
+}
+
+footer small {
+  color: #68748f;
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    padding: 15px 5%;
+    height: auto;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .nav-links {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 65px 6%;
+  }
+
+  .hero-card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .class-grid, .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .class-grid, .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .classes-section h2, .features-section h2 {
+    font-size: 27px;
+  }
+}
